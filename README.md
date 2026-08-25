@@ -1,8 +1,10 @@
 # HW06 — JavaScript Intermediate
 
+Karol Dayanne Rodriguez Gonzalez: ttps://dsaw-2026-2.github.io/hw06-javascript-intermediate-karolrodriguezx-code/
+
 **Week 6 · DSAW · Universidad de La Sabana**
 
-Karol Dayanne Rodriguez Gonzalez: ttps://dsaw-2026-2.github.io/hw06-javascript-intermediate-karolrodriguezx-code/
+
 ## Objective
 
 Demonstrate command of modern array methods by building a filterable list UI over a real dataset.
