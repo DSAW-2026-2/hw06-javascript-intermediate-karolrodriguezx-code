@@ -1,6 +1,9 @@
 # HW06 — JavaScript Intermediate
 
+Karol Dayanne Rodriguez Gonzalez: ttps://dsaw-2026-2.github.io/hw06-javascript-intermediate-karolrodriguezx-code/
+
 **Week 6 · DSAW · Universidad de La Sabana**
+
 
 ## Objective
 
